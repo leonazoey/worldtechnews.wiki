@@ -10,7 +10,7 @@ Even better, your lawyer can help you through the steps you need to take for the
  
 **Identify the Responsible Driver**
 
-When possible, it’s also important to identify who caused the accident as quickly as possible. If you remember details about the car or the license plate, your <a href=="https://www.greensteinmilbauer.com/nyc-car-accident-lawyer/">NYC car accident attorney</a> can use their resources to seek the responsible driver. Eyewitnesses may have also gotten a look at the vehicle, driver, or license plate.
+When possible, it’s also important to identify who caused the accident as quickly as possible. If you remember details about the car or the license plate, your <a href="https://www.greensteinmilbauer.com/nyc-car-accident-lawyer/">NYC car accident attorney</a> can use their resources to seek the responsible driver. Eyewitnesses may have also gotten a look at the vehicle, driver, or license plate.
 
 If you were in a well-populated area, the accident may have even been caught on camera. Many stores and businesses have security cameras on their property, which means the liable party may have been recorded. Your lawyer can help you access copies of that information and use it to seek out the responsible party. 
 
